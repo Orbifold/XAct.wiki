@@ -1,1 +1,1 @@
-Welcome to the XAct wiki!
+XAct is a Swift library based on the [Numerics library](http://numerics.io), for more information please visit [Orbifold Consulting](http://www.orbifold.net).

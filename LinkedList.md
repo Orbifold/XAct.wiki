@@ -1,0 +1,1 @@
+ A linked list is a data structure consisting of a group of nodes which together represent an ordered sequence.

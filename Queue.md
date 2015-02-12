@@ -1,0 +1,1 @@
+In a first-in first-out (FIFO) data structure, the first element added to the queue will be the first one to be removed. This is equivalent to the requirement that once a new element is added, all elements that were added before have to be removed before the new element can be removed.
